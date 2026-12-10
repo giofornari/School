@@ -1,0 +1,14 @@
+<!ELEMENT catalogo (libro+)>
+
+<!ELEMENT libro (titolo, autore, annoPubblicazione, editore, genere?, copieDisponibili)>
+<!ATTLIST libro isbn ID #REQUIRED>
+
+<!ELEMENT titolo (#PCDATA)>
+
+<!ELEMENT autore (#PCDATA)>
+<!ATTLIST autore nazionalita CDATA #IMPLIED>
+
+<!ELEMENT annoPubblicazione (#PCDATA)>
+<!ELEMENT editore (#PCDATA)>
+<!ELEMENT genere (#PCDATA)>
+<!ELEMENT copieDisponibili (#PCDATA)>

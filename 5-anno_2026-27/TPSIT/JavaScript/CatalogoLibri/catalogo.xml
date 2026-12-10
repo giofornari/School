@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo>
+    <libro isbn="ISBN-001">
+        <titolo>Il nome della rosa</titolo>
+        <autore nazionalita="italiana">Umberto Eco</autore>
+        <annoPubblicazione>1980</annoPubblicazione>
+        <editore>Bompiani</editore>
+        <genere>Giallo storico</genere>
+        <copieDisponibili>5</copieDisponibili>
+    </libro>
+    <libro isbn="ISBN-002">
+        <titolo>1984</titolo>
+        <autore nazionalita="inglese">George Orwell</autore>
+        <annoPubblicazione>1949</annoPubblicazione>
+        <editore>Mondadori</editore>
+        <copieDisponibili>3</copieDisponibili>
+    </libro>
+    <libro isbn="ISBN-003">
+        <titolo>Il Piccolo Principe</titolo>
+        <autore>Antoine de Saint-Exupéry</autore>
+        <annoPubblicazione>1943</annoPubblicazione>
+        <editore>Gallimard</editore>
+        <genere>Fiaba</genere>
+        <copieDisponibili>10</copieDisponibili>
+    </libro>
+</catalogo>
