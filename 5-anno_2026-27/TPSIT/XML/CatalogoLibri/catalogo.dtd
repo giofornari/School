@@ -1,0 +1,22 @@
+<!-- catalogo.dtd: struttura del catalogo dei libri digitali -->
+
+<!ELEMENT catalogo (scuola, libro+)>
+<!ELEMENT scuola (#PCDATA)>
+
+<!-- titolo e autore sono obbligatori, genere è l'unico campo che può mancare -->
+<!ELEMENT libro (titolo, autore, anno, editore, genere?, copieDisponibili)>
+
+<!-- isbn è un ID: univoco e obbligatorio. Deve iniziare con una lettera, quindi "ISBN-001" va bene e "001" no -->
+<!ATTLIST libro isbn ID #REQUIRED>
+
+<!ELEMENT titolo (#PCDATA)>
+
+<!ELEMENT autore (#PCDATA)>
+<!ATTLIST autore nazionalita CDATA #IMPLIED>
+
+<!-- anno e copieDisponibili sono solo testo: la DTD non ha tipi numerici né maschere.
+     Le 4 cifre dell'anno si potrebbero imporre solo con un XSD -->
+<!ELEMENT anno (#PCDATA)>
+<!ELEMENT editore (#PCDATA)>
+<!ELEMENT genere (#PCDATA)>
+<!ELEMENT copieDisponibili (#PCDATA)>
